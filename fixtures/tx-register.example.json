@@ -1,0 +1,38 @@
+{
+  "_AVISO": "DADOS DE EXEMPLO FABRICADOS para uso com --offline. NAO sao uma transacao real da OP Mainnet (hash, from, recovery, bloco e taxas sao inventados). Formato = resposta JSON-RPC.",
+  "transaction": {
+    "hash": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+    "blockNumber": "0x7a120",
+    "from": "0x1111111111111111111111111111111111111111",
+    "to": "0x00000000Fc25870C6eD6b6c7E41Fb078b7656f69",
+    "value": "0x0",
+    "nonce": "0x3",
+    "input": "0x4420e4860000000000000000000000002222222222222222222222222222222222222222"
+  },
+  "receipt": {
+    "status": "0x1",
+    "gasUsed": "0x2c5f1",
+    "effectiveGasPrice": "0x186a0",
+    "l1Fee": "0x2d79883d2000",
+    "logs": [
+      {
+        "address": "0x00000000Fc6c5F01Fc30151999387Bb99A9f489b",
+        "topics": [
+          "0xf2e19a901b0748d8b08e428d0468896a039ac751ec4fec49b44b7b9c28097e45",
+          "0x0000000000000000000000001111111111111111111111111111111111111111",
+          "0x000000000000000000000000000000000000000000000000000000000012d687"
+        ],
+        "data": "0x0000000000000000000000002222222222222222222222222222222222222222"
+      },
+      {
+        "address": "0x00000000fcCe7f938e7aE6D3c335bD6a1a7c593D",
+        "topics": [
+          "0xaabd75b90fb7114eb9587a54f00ce5ebe8cb4a70627f3a6c26e506ffd771fe2f",
+          "0x00000000000000000000000000000000fc25870c6ed6b6c7e41fb078b7656f69",
+          "0x000000000000000000000000000000000000000000000000000000000012d687"
+        ],
+        "data": "0x0000000000000000000000000000000000000000000000000000000000000001"
+      }
+    ]
+  }
+}

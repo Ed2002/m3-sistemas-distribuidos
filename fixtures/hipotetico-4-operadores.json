@@ -1,0 +1,18 @@
+{
+  "name": "HIPOTETICO: 4 operadores independentes, 1 validador cada",
+  "illustrative": true,
+  "model": "bft",
+  "source": "Cenario construido para ilustrar o limite n >= 3f+1; nao e medicao de nenhuma rede.",
+  "validators": [
+    { "operator": "Operador A", "count": 1 },
+    { "operator": "Operador B", "count": 1 },
+    { "operator": "Operador C", "count": 1 },
+    { "operator": "Operador D", "count": 1 }
+  ],
+  "clients": [
+    { "name": "Cliente 1", "share": 40 },
+    { "name": "Cliente 2", "share": 30 },
+    { "name": "Cliente 3", "share": 20 },
+    { "name": "Cliente 4", "share": 10 }
+  ]
+}

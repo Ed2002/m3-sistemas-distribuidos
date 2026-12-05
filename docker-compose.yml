@@ -1,0 +1,17 @@
+services:
+  inspector:
+    build: .
+    image: farcaster-inspector:latest
+    environment:
+      # RPC JSON-RPC da OP Mainnet; troque por um provedor próprio se o público limitar requisições
+      OP_RPC_URL: ${OP_RPC_URL:-https://mainnet.optimism.io}
+    volumes:
+      # permite editar/adicionar JSONs de métricas sem rebuild
+      - ./fixtures:/app/fixtures
+  tests:
+    image: mcr.microsoft.com/dotnet/sdk:8.0
+    working_dir: /src
+    volumes:
+      - .:/src
+    command: dotnet run --project tests/FarcasterInspector.Tests
+    profiles: ["tests"]

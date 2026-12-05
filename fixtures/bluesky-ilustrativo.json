@@ -1,0 +1,15 @@
+{
+  "name": "ILUSTRATIVO: Bluesky/AT Protocol (numeros inventados)",
+  "illustrative": true,
+  "model": "none",
+  "source": "NUMEROS INVENTADOS apenas para demonstrar a ferramenta. O AT Protocol nao tem consenso BFT global; 'validators' aqui = operadores de relay/infra com peso ilustrativo. Substitua por dados reais [VERIFICAR].",
+  "validators": [
+    { "operator": "Operador do relay principal", "count": 1, "power": 90 },
+    { "operator": "Relay comunitario 1", "count": 1, "power": 6 },
+    { "operator": "Relay comunitario 2", "count": 1, "power": 4 }
+  ],
+  "clients": [
+    { "name": "App oficial", "share": 85 },
+    { "name": "Outros clientes (agregado)", "share": 15 }
+  ]
+}

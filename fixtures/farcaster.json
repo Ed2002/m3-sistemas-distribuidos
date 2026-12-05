@@ -1,0 +1,12 @@
+{
+  "name": "Farcaster / Snapchain (lista oficial de validadores, consultada em 25/11/2026)",
+  "illustrative": false,
+  "model": "bft",
+  "source": "https://snapchain.farcaster.xyz/validators - 7 validadores: Neynar 5, Uno 1, Degen 1 (consulta em 25/11/2026). Nao ha dado publico confiavel de participacao por cliente, por isso 'clients' foi omitido.",
+  "note": "O conjunto de validadores muda com o tempo (validators.toml no repositorio farcasterxyz/snapchain). Atualize os numeros antes de citar.",
+  "validators": [
+    { "operator": "Neynar", "count": 5 },
+    { "operator": "Uno", "count": 1 },
+    { "operator": "Degen", "count": 1 }
+  ]
+}

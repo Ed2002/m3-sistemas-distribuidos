@@ -1,0 +1,18 @@
+{
+  "name": "ILUSTRATIVO: Nostr (numeros inventados)",
+  "illustrative": true,
+  "model": "none",
+  "source": "NUMEROS INVENTADOS apenas para demonstrar a ferramenta. Nostr nao tem consenso global; 'validators' aqui = operadores de relay com peso ilustrativo. Substitua por dados reais (p.ex. Wei & Tyson, 2024) [VERIFICAR].",
+  "validators": [
+    { "operator": "Relay A", "count": 1, "power": 20 }, { "operator": "Relay B", "count": 1, "power": 15 },
+    { "operator": "Relay C", "count": 1, "power": 12 }, { "operator": "Relay D", "count": 1, "power": 10 },
+    { "operator": "Relay E", "count": 1, "power": 10 }, { "operator": "Relay F", "count": 1, "power": 8 },
+    { "operator": "Relay G", "count": 1, "power": 8 }, { "operator": "Relay H", "count": 1, "power": 7 },
+    { "operator": "Relay I", "count": 1, "power": 5 }, { "operator": "Relay J", "count": 1, "power": 5 }
+  ],
+  "clients": [
+    { "name": "Cliente 1", "share": 30 }, { "name": "Cliente 2", "share": 25 },
+    { "name": "Cliente 3", "share": 20 }, { "name": "Cliente 4", "share": 15 },
+    { "name": "Cliente 5", "share": 10 }
+  ]
+}
